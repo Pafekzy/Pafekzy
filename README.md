@@ -1,7 +1,7 @@
 <!-- Profile README for Pafekzy / Emmanuel Ukom Ezuma -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0F626A&height=190&section=header&text=Emmanuel%20Ukom%20Ezuma&fontColor=F7F9FC&fontSize=38&fontAlignY=38&desc=Technical%20Project%20%26%20Programme%20Manager%20%7C%20Software%20Engineer&descAlignY=60&descSize=16&animation=fadeIn" alt="Animated teal profile header" />
+  <img src="https://raw.githubusercontent.com/Pafekzy/Pafekzy/main/assets/profile-illustration.jpg" width="640" alt="Illustrated portrait of Emmanuel Ukom Ezuma with ImaginRight signature" />
 </p>
 
 <p align="center">
@@ -85,7 +85,3 @@ Software engineering and PMO delivery across digital product initiatives.
 - Connect with me on [LinkedIn](https://www.linkedin.com/in/imaginright/)
 - Visit the [KoloCred Labs organisation](https://github.com/kolocred-labs)
 - Reach out at [pafekzy@gmail.com](mailto:pafekzy@gmail.com)
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=1F2A44&height=100&section=footer&animation=fadeIn" alt="Animated footer" />
-</p>
