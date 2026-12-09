@@ -87,10 +87,5 @@ Software engineering and PMO delivery across digital product initiatives.
 - Reach out at [pafekzy@gmail.com](mailto:pafekzy@gmail.com)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pafekzy&show_icons=true&hide_border=true&bg_color=F7F9FC&title_color=0F626A&text_color=1F2A44&icon_color=0F626A&rank_icon=github" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pafekzy&layout=compact&hide_border=true&bg_color=F7F9FC&title_color=0F626A&text_color=1F2A44" height="165" alt="Top languages" />
-</p>
-
-<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=1F2A44&height=100&section=footer&animation=fadeIn" alt="Animated footer" />
 </p>
