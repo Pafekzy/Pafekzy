@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/Pafekzy">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=0F626A&center=true&vCenter=true&width=900&lines=I+connect+people%2C+flow+and+evidence.;I+turn+ambiguous+work+into+visible+delivery.;I+bridge+technical+execution+with+business+outcomes.;I+build+systems+that+move+from+plan+to+operations." alt="Animated introduction" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=0F626A&center=true&vCenter=true&width=900&lines=I+connect+people%2C+flow+and+evidence.;I+turn+ambiguous+work+into+visible+delivery.;I+bridge+technical+execution+with+business+outcomes.;I+build+systems+that+move+from+plan+to+operations.;I+am+an+AI+Native+Problem+Solver." alt="Animated introduction" />
   </a>
 </p>
 
@@ -20,7 +20,7 @@
 
 ## About me
 
-I am a multidisciplinary delivery professional working where project ownership, software engineering and operational follow-through meet.
+I am an **AI Native Problem Solver** and multidisciplinary delivery professional working where project ownership, software engineering and operational follow-through meet.
 
 My strongest work sits at the intersection of:
 
@@ -39,6 +39,7 @@ I enjoy turning unclear requirements into structured work, helping teams make be
 | **Agile ways of working** | Support planning, stand-ups, reviews, retrospectives, prioritisation and continuous improvement. |
 | **Stakeholder leadership** | Align contributors, communicate trade-offs and keep feedback loops moving toward closure. |
 | **Product thinking** | Move from understand to shape, prototype, test, decide and record. |
+| **AI-native problem solving** | Use AI thoughtfully to explore ambiguity, accelerate learning and turn insight into practical action. |
 
 ## Delivery motion
 
@@ -77,6 +78,7 @@ Software engineering and PMO delivery across digital product initiatives.
   <img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-6C7A89?style=flat-square" alt="Agile Scrum">
   <img src="https://img.shields.io/badge/Stakeholder%20Management-0F626A?style=flat-square" alt="Stakeholder Management">
   <img src="https://img.shields.io/badge/Status%20Reporting-1F2A44?style=flat-square" alt="Status Reporting">
+  <img src="https://img.shields.io/badge/AI%20Native%20Problem%20Solver-0F626A?style=flat-square" alt="AI Native Problem Solver">
 </p>
 
 ## Explore the work
